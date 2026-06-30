@@ -1,4 +1,4 @@
-# FlexAttention Graph Transformer
+# Efficient Edge-aware Attention Network for Graph Generation
 
 Reference implementation for the edge-aware graph transformer based on
 PyTorch's `flex_attention`, used in "Efficient Edge-Aware Attention Network for Graph Generation".
@@ -82,3 +82,16 @@ top of each script to match a different setup.
 
 - PyTorch with `flex_attention` support (PyTorch ≥ 2.5) and a CUDA GPU.
 - `pyyaml` for config parsing.
+
+## Citation
+Please use:
+```
+@inproceedings{
+jung2026efficient,
+title={Efficient Edge-aware Attention Network for Graph Generation},
+author={Vincent Jung and Alba Carballo-Castro and Yiming QIN and Lonneke van der Plas and Pascal Frossard},
+booktitle={ICML 2026 Workshop on Structured Probabilistic Inference {\&} Generative Modeling},
+year={2026},
+url={https://openreview.net/forum?id=zJf5SIq74D}
+}
+```
