@@ -1,0 +1,52 @@
+[workspace]
+authors = ["vjung <vincent.jung@epfl.ch>"]
+channels = ["conda-forge","nvidia", "pytorch"]
+name = "RNA-Structure"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[activation.env]
+CUDA_HOME="$CONDA_PREFIX"
+
+[system-requirements]
+cuda = "12.9"
+
+[dependencies]
+python = "*"
+rdkit = "*"
+graph-tool = "*"
+pytorch-gpu = ">=2.5.0"
+psi4 = "*"
+cairosvg = "*"
+pytest = ">=8.4.2,<9"
+cuda-toolkit = "12.9.*"
+cuda-compiler = "12.9.*"
+cuda-cudart-dev = "12.9.*"
+cuda-nvrtc-dev = "12.9.*"
+
+[pypi-dependencies]
+ipykernel = "*"
+hydra-core = "*"
+imageio = "*"
+matplotlib = "*"
+networkx = "*"
+numpy = "*"
+omegaconf = "*"
+overrides = "*"
+pandas = "*"
+pyemd = "*"
+PyGSP = "*"
+pytorch_lightning = "*"
+scipy = "*"
+setuptools = "*"
+torch_geometric = "*"
+torchmetrics = "*"
+tqdm = "*"
+wandb = "*"
+seaborn = "*"
+gpustat = "*"
+black = "*"
+defog = {path=".", editable = true}
+polyleven = ">=0.9.0, <0.10"
